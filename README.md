@@ -31,7 +31,7 @@ users.insert({ name: 'Alice', age: 30 });
 - [Deployment Guide](docs/guides/deployment.md)
 - [Contributing](CONTRIBUTING.md)
 
-## Suported Platforms
+## Supported Platforms
 
 - Node.js 14+
 - Python 3.7+
