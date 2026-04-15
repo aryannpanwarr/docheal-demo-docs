@@ -1,6 +1,6 @@
 # AcmeDB
 
-AcmeDB is a fast, lightweight databse for modern applications. It supports JSON documents, full-text serach, and real-time syncing.
+AcmeDB is a fast, lightweight database for modern applications. It supports JSON documents, full-text search, and real-time syncing.
 
 ## Quick Start
 
